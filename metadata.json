@@ -1,0 +1,6 @@
+{
+  "name": "Saif Atelier",
+  "description": "A dynamic, Firebase-backed e-commerce storefront with a 10-product catalog system and dedicated admin panel for managing inventory and orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
